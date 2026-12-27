@@ -86,18 +86,21 @@ export default function Hero() {
           </motion.div>
 
           {/* Main headline */}
+          {/* Responsive main headline */}
           <motion.h1
             variants={fadeUp}
-            className="font-tech text-[clamp(2.25rem,4.5vw,4.2rem)] font-semibold leading-[1.16] tracking-[-0.06em]"
+            className="mx-auto w-full max-w-[1100px] font-tech text-[clamp(2rem,5.5vw,4.2rem)] font-semibold leading-[1.2] tracking-[-0.045em] break-words"
           >
             Building digital
             <br className="hidden sm:block" />
 
             <span className="text-[#B8ED55]">
-              experiences
+              {" "}experiences
             </span>
 
-            {" "}that work
+            <br className="hidden sm:block" />
+
+            that work
             <span className="text-[#B8ED55]">.</span>
           </motion.h1>
 
