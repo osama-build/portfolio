@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import "../loader/loader.css";
+import "./loader.css";
 
 export default function Loader() {
   const [progress, setProgress] = useState(0);
