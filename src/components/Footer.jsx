@@ -20,7 +20,7 @@ import {
 const socialLinks = [
   {
     name: "GitHub",
-    href: "https://github.com/usamaanwr",
+    href: "https://github.com/osama-build",
     icon: FiGithub,
   },
   {
