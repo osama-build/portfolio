@@ -10,10 +10,12 @@ import ServicesPage from "./pages/ServicesPage"
 import ContactPage from "./pages/ContactPage";
 import MyWorkDetail from "./pages/MyWorkDetail";
 import "./App.css";
+import Loader from "./components/loader/loader";
 
 export default function App() {
   return (
     <BrowserRouter>
+    <Loader/>
       <Routes>
         <Route element={<MainLayout />}>
           <Route path="/" element={<Home />} />
