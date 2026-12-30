@@ -34,15 +34,19 @@
   width: 64px;
   height: auto;
   color: var(--text-primary, #ffffff);
-  animation: pulseLogo 1.2s ease-in-out infinite alternate;
+  transform-origin: center;
+  animation: pulseLogo 1.5s ease-in-out infinite;
 }
-
 .logo-dot {
   width: 14px;
   height: 14px;
-  border-radius: 50%;
+  border-radius: 4px;
   background: #a3e635;
   margin-bottom: 10px;
+
+  box-shadow: 0 0 20px rgba(163, 230, 53, 0.5);
+
+  animation: dotEscape 2.5s ease-in-out infinite;
 }
 
 .loader-bottom {
@@ -70,12 +74,35 @@
 }
 
 @keyframes pulseLogo {
-  from {
-    transform: scale(0.95);
-    opacity: 0.8;
-  }
-  to {
+  0%, 100% {
     transform: scale(1);
     opacity: 1;
+  }
+
+  50% {
+    transform: scale(0.92);
+    opacity: 0.75;
+  }
+}
+
+@keyframes dotEscape {
+  0% {
+    transform: translate(0, 0) rotate(0deg);
+  }
+
+  25% {
+    transform: translate(25px, -30px) rotate(90deg);
+  }
+
+  50% {
+    transform: translate(0, -55px) rotate(180deg);
+  }
+
+  75% {
+    transform: translate(-25px, -30px) rotate(270deg);
+  }
+
+  100% {
+    transform: translate(0, 0) rotate(360deg);
   }
 }
