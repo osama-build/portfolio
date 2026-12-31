@@ -1,12 +1,12 @@
 
 import { Link } from "react-router-dom";
-
+import { SiX } from "react-icons/si";
 import {
   FiGithub,
   FiLinkedin,
-  FiTwitter,
   FiInstagram,
   FiArrowUpRight,
+  FiFacebook
 } from "react-icons/fi";
 
 /**
@@ -25,17 +25,22 @@ const socialLinks = [
   },
   {
     name: "LinkedIn",
-    href: "https://www.linkedin.com/in/osamadev-builds/",
+    href: "https://www.linkedin.com/in/osama-build/",
     icon: FiLinkedin,
   },
   {
+    name: "Facebook",
+    href: "https://web.facebook.com/osamabuild",
+    icon: FiFacebook,
+  },
+  {
     name: "X (Twitter)",
-    href: "https://x.com/osamadev_builds",
-    icon: FiTwitter,
+    href: "https://x.com/osama_build",
+    icon: SiX,
   },
   {
     name: "Instagram",
-    href: "https://www.instagram.com/osamadev_builds/",
+    href: "https://www.instagram.com/osama_build/",
     icon: FiInstagram,
   },
 ];
